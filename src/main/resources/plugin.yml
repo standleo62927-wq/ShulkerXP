@@ -1,0 +1,9 @@
+name: ShulkerXP
+version: 1.0.0
+main: dev.shulkerxp.ShulkerXPPlugin
+api-version: '1.21'
+description: Open shulker boxes with right click and instant XP pickup
+permissions:
+  shulkerxp.use:
+    description: Open shulker box in hand with right click
+    default: true

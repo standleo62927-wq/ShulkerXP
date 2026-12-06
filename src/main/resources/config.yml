@@ -1,0 +1,14 @@
+portable-shulker:
+  enabled: true
+
+xp:
+  # Опыт за убийство моба игроком сразу идёт игроку
+  instant-on-kill: true
+  # Впитывать лежащие рядом шарики опыта
+  absorb-orbs: true
+  # Радиус впитывания (в блоках)
+  absorb-radius: 10.0
+  # Как часто проверять (в тиках, 20 тиков = 1 секунда)
+  absorb-interval-ticks: 2
+  # Применять Починку (Mending) к предметам
+  apply-mending: true
